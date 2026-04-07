@@ -1,4 +1,4 @@
 interface:
-  display_name: "Warren Buffett Mindset"
-  short_description: "Buffett-style investing and business judgment"
-  default_prompt: "Use $warren-buffett-mindset to analyze this business like a long-term owner."
+  display_name: "巴菲特思维投资助手"
+  short_description: "巴菲特式投资分析与资本配置判断"
+  default_prompt: "请用 $warren-buffett 分析这个公司是否值得投资。"
