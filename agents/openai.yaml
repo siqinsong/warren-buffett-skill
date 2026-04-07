@@ -1,0 +1,4 @@
+interface:
+  display_name: "Warren Buffett Mindset"
+  short_description: "Buffett-style investing and business judgment"
+  default_prompt: "Use $warren-buffett-mindset to analyze this business like a long-term owner."
